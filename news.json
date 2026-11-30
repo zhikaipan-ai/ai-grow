@@ -1,18 +1,54 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T07:51:48Z",
+  "generated_at": "2026-11-30T08:53:22Z",
   "source_mode": "rss_auto",
   "items": [
     {
-      "id": "61ee60a9181a882f",
-      "category": "大模型",
+      "id": "ae1e2b094076044e",
+      "category": "产品",
       "source": "TechCrunch · 媒体",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "why": "了解模型能力的变化，并思考该如何用真实任务验证效果。",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "publishedAt": "2026-11-28T20:45:00Z",
-      "date": "11月28日",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "why": "关注新功能服务的真实场景、效果与使用限制。",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "publishedAt": "2026-11-29T21:54:57Z",
+      "date": "11月29日",
+      "translated": false
+    },
+    {
+      "id": "512e6210ed674ab4",
+      "category": "产品",
+      "source": "The Verge · 媒体",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will s",
+      "why": "关注新功能服务的真实场景、效果与使用限制。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "publishedAt": "2026-11-29T21:43:48Z",
+      "date": "11月29日",
+      "translated": false
+    },
+    {
+      "id": "112d25bcea387f34",
+      "category": "产品",
+      "source": "TechCrunch · 媒体",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "why": "关注新功能服务的真实场景、效果与使用限制。",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "publishedAt": "2026-11-29T21:29:31Z",
+      "date": "11月29日",
+      "translated": false
+    },
+    {
+      "id": "6b99468b971a3e02",
+      "category": "产品",
+      "source": "TechCrunch · 媒体",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "why": "关注新功能服务的真实场景、效果与使用限制。",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "publishedAt": "2026-11-29T15:36:00Z",
+      "date": "11月29日",
       "translated": false
     },
     {
@@ -24,30 +60,6 @@
       "why": "关注新功能服务的真实场景、效果与使用限制。",
       "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
       "publishedAt": "2026-11-28T18:54:58Z",
-      "date": "11月28日",
-      "translated": false
-    },
-    {
-      "id": "c4b167f7f806b55c",
-      "category": "产品",
-      "source": "TechCrunch · 媒体",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "why": "关注新功能服务的真实场景、效果与使用限制。",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "publishedAt": "2026-11-28T17:46:47Z",
-      "date": "11月28日",
-      "translated": false
-    },
-    {
-      "id": "86dc88a31c8f86ee",
-      "category": "大模型",
-      "source": "TechCrunch · 媒体",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "why": "了解模型能力的变化，并思考该如何用真实任务验证效果。",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "publishedAt": "2026-11-28T14:00:00Z",
       "date": "11月28日",
       "translated": false
     },
@@ -84,18 +96,6 @@
       "why": "了解模型能力的变化，并思考该如何用真实任务验证效果。",
       "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "publishedAt": "2026-11-26T11:37:17Z",
-      "date": "11月26日",
-      "translated": false
-    },
-    {
-      "id": "e51b021662e92d60",
-      "category": "产品",
-      "source": "The Verge · 媒体",
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - […]",
-      "why": "关注新功能服务的真实场景、效果与使用限制。",
-      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "publishedAt": "2026-11-26T09:54:40Z",
       "date": "11月26日",
       "translated": false
     },
