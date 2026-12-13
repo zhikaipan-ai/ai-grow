@@ -1,8 +1,68 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T15:00:11Z",
+  "generated_at": "2026-12-13T13:45:37Z",
   "source_mode": "rss_auto",
   "items": [
+    {
+      "id": "448c1ad557ea839c",
+      "category": "产品",
+      "source": "TechCrunch · 媒体",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "why": "关注新功能服务的真实场景、效果与使用限制。",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "publishedAt": "2026-12-12T20:50:56Z",
+      "date": "12月12日",
+      "translated": false
+    },
+    {
+      "id": "6cdfccfe5e211bc7",
+      "category": "Agent",
+      "source": "The Verge · 媒体",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invader",
+      "why": "观察 Agent 如何调用工具、管理权限和保证任务可靠完成。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "publishedAt": "2026-12-12T19:13:02Z",
+      "date": "12月12日",
+      "translated": false
+    },
+    {
+      "id": "fc7346e1d133e05a",
+      "category": "产品",
+      "source": "TechCrunch · 媒体",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "why": "关注新功能服务的真实场景、效果与使用限制。",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "publishedAt": "2026-12-12T18:00:00Z",
+      "date": "12月12日",
+      "translated": false
+    },
+    {
+      "id": "2137846223283e07",
+      "category": "产品",
+      "source": "TechCrunch · 媒体",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "why": "关注新功能服务的真实场景、效果与使用限制。",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "publishedAt": "2026-12-12T17:27:55Z",
+      "date": "12月12日",
+      "translated": false
+    },
+    {
+      "id": "145f5dd3b2f3ae57",
+      "category": "大模型",
+      "source": "The Verge · 媒体",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+      "why": "了解模型能力的变化，并思考该如何用真实任务验证效果。",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "publishedAt": "2026-12-12T17:24:57Z",
+      "date": "12月12日",
+      "translated": false
+    },
     {
       "id": "a9c456a3b56e835a",
       "category": "产品",
@@ -13,42 +73,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
       "publishedAt": "2026-12-12T12:00:00Z",
       "date": "12月12日",
-      "translated": false
-    },
-    {
-      "id": "6913132630c2d337",
-      "category": "大模型",
-      "source": "TechCrunch · 媒体",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "why": "了解模型能力的变化，并思考该如何用真实任务验证效果。",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "publishedAt": "2026-12-12T00:11:21Z",
-      "date": "12月12日",
-      "translated": false
-    },
-    {
-      "id": "bf81f85f80fb0163",
-      "category": "产品",
-      "source": "The Verge · 媒体",
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
-      "why": "关注新功能服务的真实场景、效果与使用限制。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "publishedAt": "2026-12-11T23:13:05Z",
-      "date": "12月11日",
-      "translated": false
-    },
-    {
-      "id": "a2eb26cd40fb67a7",
-      "category": "产品",
-      "source": "TechCrunch · 媒体",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "why": "关注新功能服务的真实场景、效果与使用限制。",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "publishedAt": "2026-12-11T20:57:05Z",
-      "date": "12月11日",
       "translated": false
     },
     {
@@ -64,18 +88,6 @@
       "translated": false
     },
     {
-      "id": "0377ef84a0e9eaf7",
-      "category": "多模态",
-      "source": "The Verge · 媒体",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
-      "why": "试试看图像、音频或视频能力是否能简化你已有的工作流。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "publishedAt": "2026-12-11T19:00:00Z",
-      "date": "12月11日",
-      "translated": false
-    },
-    {
       "id": "eaf0444475a5f74f",
       "category": "产品",
       "source": "MIT Technology Review · 媒体",
@@ -84,18 +96,6 @@
       "why": "关注新功能服务的真实场景、效果与使用限制。",
       "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
       "publishedAt": "2026-12-11T18:23:07Z",
-      "date": "12月11日",
-      "translated": false
-    },
-    {
-      "id": "b827c50a7456b365",
-      "category": "产品",
-      "source": "TechCrunch · 媒体",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "why": "关注新功能服务的真实场景、效果与使用限制。",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "publishedAt": "2026-12-11T16:10:27Z",
       "date": "12月11日",
       "translated": false
     },
