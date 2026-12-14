@@ -1,18 +1,54 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T13:45:37Z",
+  "generated_at": "2026-12-14T14:45:05Z",
   "source_mode": "rss_auto",
   "items": [
     {
-      "id": "448c1ad557ea839c",
+      "id": "833f860e6b5bed51",
+      "category": "产品",
+      "source": "MIT Technology Review · 媒体",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
+      "why": "关注新功能服务的真实场景、效果与使用限制。",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "publishedAt": "2026-12-14T10:00:00Z",
+      "date": "12月14日",
+      "translated": false
+    },
+    {
+      "id": "7d9bd49f7a3238b9",
       "category": "产品",
       "source": "TechCrunch · 媒体",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
       "why": "关注新功能服务的真实场景、效果与使用限制。",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "publishedAt": "2026-12-12T20:50:56Z",
-      "date": "12月12日",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "publishedAt": "2026-12-13T21:51:05Z",
+      "date": "12月13日",
+      "translated": false
+    },
+    {
+      "id": "147ee710fd9342b7",
+      "category": "大模型",
+      "source": "TechCrunch · 媒体",
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "why": "了解模型能力的变化，并思考该如何用真实任务验证效果。",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "publishedAt": "2026-12-13T19:33:17Z",
+      "date": "12月13日",
+      "translated": false
+    },
+    {
+      "id": "5c4642ceada79070",
+      "category": "多模态",
+      "source": "TechCrunch · 媒体",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "why": "试试看图像、音频或视频能力是否能简化你已有的工作流。",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "publishedAt": "2026-12-13T16:00:00Z",
+      "date": "12月13日",
       "translated": false
     },
     {
@@ -24,30 +60,6 @@
       "why": "观察 Agent 如何调用工具、管理权限和保证任务可靠完成。",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
       "publishedAt": "2026-12-12T19:13:02Z",
-      "date": "12月12日",
-      "translated": false
-    },
-    {
-      "id": "fc7346e1d133e05a",
-      "category": "产品",
-      "source": "TechCrunch · 媒体",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "why": "关注新功能服务的真实场景、效果与使用限制。",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "publishedAt": "2026-12-12T18:00:00Z",
-      "date": "12月12日",
-      "translated": false
-    },
-    {
-      "id": "2137846223283e07",
-      "category": "产品",
-      "source": "TechCrunch · 媒体",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "why": "关注新功能服务的真实场景、效果与使用限制。",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "publishedAt": "2026-12-12T17:27:55Z",
       "date": "12月12日",
       "translated": false
     },
@@ -96,18 +108,6 @@
       "why": "关注新功能服务的真实场景、效果与使用限制。",
       "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
       "publishedAt": "2026-12-11T18:23:07Z",
-      "date": "12月11日",
-      "translated": false
-    },
-    {
-      "id": "34c9d7b5e73b0d86",
-      "category": "产品",
-      "source": "Google DeepMind 官方",
-      "title": "Easing power grid congestion",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "why": "关注新功能服务的真实场景、效果与使用限制。",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "publishedAt": "2026-12-11T14:59:34Z",
       "date": "12月11日",
       "translated": false
     },
