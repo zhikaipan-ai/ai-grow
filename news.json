@@ -1,8 +1,68 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T05:38:32Z",
+  "generated_at": "2026-12-20T05:31:06Z",
   "source_mode": "rss_auto",
   "items": [
+    {
+      "id": "eea2e5520836a5ec",
+      "category": "产品",
+      "source": "TechCrunch · 媒体",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "why": "关注新功能服务的真实场景、效果与使用限制。",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "publishedAt": "2026-12-19T20:43:28Z",
+      "date": "12月19日",
+      "translated": false
+    },
+    {
+      "id": "dee0a60b25195ed2",
+      "category": "产品",
+      "source": "TechCrunch · 媒体",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "why": "关注新功能服务的真实场景、效果与使用限制。",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "publishedAt": "2026-12-19T20:05:57Z",
+      "date": "12月19日",
+      "translated": false
+    },
+    {
+      "id": "a077186f78fc98de",
+      "category": "Agent",
+      "source": "The Verge · 媒体",
+      "title": "The year AI got better, and the backlash got worse",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "why": "观察 Agent 如何调用工具、管理权限和保证任务可靠完成。",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "publishedAt": "2026-12-19T15:00:00Z",
+      "date": "12月19日",
+      "translated": false
+    },
+    {
+      "id": "b17f2fbfd07a386d",
+      "category": "多模态",
+      "source": "The Verge · 媒体",
+      "title": "Of course AI can’t make GTA VI",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+      "why": "试试看图像、音频或视频能力是否能简化你已有的工作流。",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "publishedAt": "2026-12-19T14:00:00Z",
+      "date": "12月19日",
+      "translated": false
+    },
+    {
+      "id": "b90502634573b200",
+      "category": "产品",
+      "source": "The Verge · 媒体",
+      "title": "Our favorite Installer things of 2026",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
+      "why": "关注新功能服务的真实场景、效果与使用限制。",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "publishedAt": "2026-12-19T13:00:00Z",
+      "date": "12月19日",
+      "translated": false
+    },
     {
       "id": "d28fc1877bc1c49f",
       "category": "产品",
@@ -16,54 +76,6 @@
       "translated": false
     },
     {
-      "id": "a6e5a764e5dc6f4a",
-      "category": "多模态",
-      "source": "The Verge · 媒体",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
-      "why": "试试看图像、音频或视频能力是否能简化你已有的工作流。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "publishedAt": "2026-12-18T23:04:08Z",
-      "date": "12月18日",
-      "translated": false
-    },
-    {
-      "id": "459b9f1e320ff2ad",
-      "category": "产品",
-      "source": "The Verge · 媒体",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
-      "why": "关注新功能服务的真实场景、效果与使用限制。",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "publishedAt": "2026-12-18T22:37:33Z",
-      "date": "12月18日",
-      "translated": false
-    },
-    {
-      "id": "5600f3c41c060f45",
-      "category": "产品",
-      "source": "TechCrunch · 媒体",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "why": "关注新功能服务的真实场景、效果与使用限制。",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "publishedAt": "2026-12-18T22:19:44Z",
-      "date": "12月18日",
-      "translated": false
-    },
-    {
-      "id": "f7a0e2eee2b39cf8",
-      "category": "大模型",
-      "source": "TechCrunch · 媒体",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "why": "了解模型能力的变化，并思考该如何用真实任务验证效果。",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "publishedAt": "2026-12-18T20:48:26Z",
-      "date": "12月18日",
-      "translated": false
-    },
-    {
       "id": "5deaeedc4f145dbf",
       "category": "Agent",
       "source": "Google AI 官方",
@@ -72,18 +84,6 @@
       "why": "观察 Agent 如何调用工具、管理权限和保证任务可靠完成。",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "publishedAt": "2026-12-18T16:00:00Z",
-      "date": "12月18日",
-      "translated": false
-    },
-    {
-      "id": "7d4d9ecdf3e68684",
-      "category": "Agent",
-      "source": "The Verge · 媒体",
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
-      "why": "观察 Agent 如何调用工具、管理权限和保证任务可靠完成。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "publishedAt": "2026-12-18T13:00:03Z",
       "date": "12月18日",
       "translated": false
     },
