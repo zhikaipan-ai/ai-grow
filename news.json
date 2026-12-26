@@ -1,8 +1,32 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T06:48:36Z",
+  "generated_at": "2026-12-26T06:30:03Z",
   "source_mode": "rss_auto",
   "items": [
+    {
+      "id": "fb66b7d2b18afd17",
+      "category": "产品",
+      "source": "TechCrunch · 媒体",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "why": "关注新功能服务的真实场景、效果与使用限制。",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "publishedAt": "2026-12-25T23:25:29Z",
+      "date": "12月25日",
+      "translated": false
+    },
+    {
+      "id": "ffe6db58d84e6bd3",
+      "category": "产品",
+      "source": "The Verge · 媒体",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "why": "关注新功能服务的真实场景、效果与使用限制。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "publishedAt": "2026-12-25T12:00:00Z",
+      "date": "12月25日",
+      "translated": false
+    },
     {
       "id": "7e12c791861cb19e",
       "category": "Agent",
@@ -40,18 +64,6 @@
       "translated": false
     },
     {
-      "id": "ffc4db7543a2a952",
-      "category": "大模型",
-      "source": "TechCrunch · 媒体",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "why": "了解模型能力的变化，并思考该如何用真实任务验证效果。",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "publishedAt": "2026-12-24T15:00:00Z",
-      "date": "12月24日",
-      "translated": false
-    },
-    {
       "id": "82d3a79dd2bc06d7",
       "category": "大模型",
       "source": "The Verge · 媒体",
@@ -60,18 +72,6 @@
       "why": "了解模型能力的变化，并思考该如何用真实任务验证效果。",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "publishedAt": "2026-12-24T13:08:03Z",
-      "date": "12月24日",
-      "translated": false
-    },
-    {
-      "id": "34700f698502ae96",
-      "category": "产品",
-      "source": "The Verge · 媒体",
-      "title": "The night sky is not your server farm",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
-      "why": "关注新功能服务的真实场景、效果与使用限制。",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "publishedAt": "2026-12-24T12:00:00Z",
       "date": "12月24日",
       "translated": false
     },
