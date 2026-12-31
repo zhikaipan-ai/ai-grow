@@ -1,8 +1,56 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T07:02:51Z",
+  "generated_at": "2026-12-31T07:06:55Z",
   "source_mode": "rss_auto",
   "items": [
+    {
+      "id": "abdceff32b3e1f27",
+      "category": "大模型",
+      "source": "TechCrunch · 媒体",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "why": "了解模型能力的变化，并思考该如何用真实任务验证效果。",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "publishedAt": "2026-12-30T15:27:00Z",
+      "date": "12月30日",
+      "translated": false
+    },
+    {
+      "id": "8fc32d8966601f43",
+      "category": "大模型",
+      "source": "The Verge · 媒体",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+      "why": "了解模型能力的变化，并思考该如何用真实任务验证效果。",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "publishedAt": "2026-12-30T14:28:47Z",
+      "date": "12月30日",
+      "translated": false
+    },
+    {
+      "id": "d59403fd4f355a26",
+      "category": "大模型",
+      "source": "The Verge · 媒体",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+      "why": "了解模型能力的变化，并思考该如何用真实任务验证效果。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "publishedAt": "2026-12-30T13:00:00Z",
+      "date": "12月30日",
+      "translated": false
+    },
+    {
+      "id": "0663f045dc6f9026",
+      "category": "产品",
+      "source": "The Verge · 媒体",
+      "title": "The year AI hacked it all",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
+      "why": "关注新功能服务的真实场景、效果与使用限制。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "date": "12月30日",
+      "translated": false
+    },
     {
       "id": "6786eb116754e9ca",
       "category": "生产力",
@@ -24,30 +72,6 @@
       "why": "关注新功能服务的真实场景、效果与使用限制。",
       "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "publishedAt": "2026-12-29T23:23:56Z",
-      "date": "12月29日",
-      "translated": false
-    },
-    {
-      "id": "1e753c59111cefed",
-      "category": "产品",
-      "source": "The Verge · 媒体",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
-      "why": "关注新功能服务的真实场景、效果与使用限制。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "publishedAt": "2026-12-29T22:44:41Z",
-      "date": "12月29日",
-      "translated": false
-    },
-    {
-      "id": "aedbdae572fdea41",
-      "category": "产品",
-      "source": "TechCrunch · 媒体",
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "why": "关注新功能服务的真实场景、效果与使用限制。",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "publishedAt": "2026-12-29T20:15:00Z",
       "date": "12月29日",
       "translated": false
     },
@@ -76,30 +100,6 @@
       "translated": false
     },
     {
-      "id": "410813efb31a7a33",
-      "category": "Agent",
-      "source": "The Verge · 媒体",
-      "title": "PlayStation has been training AI on your personal data for months",
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
-      "why": "观察 Agent 如何调用工具、管理权限和保证任务可靠完成。",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "publishedAt": "2026-12-29T13:57:14Z",
-      "date": "12月29日",
-      "translated": false
-    },
-    {
-      "id": "b693adb911cd1e4f",
-      "category": "大模型",
-      "source": "The Verge · 媒体",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
-      "why": "了解模型能力的变化，并思考该如何用真实任务验证效果。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "publishedAt": "2026-12-29T13:00:00Z",
-      "date": "12月29日",
-      "translated": false
-    },
-    {
       "id": "bb655b0433d72ed2",
       "category": "产品",
       "source": "Google AI 官方",
@@ -109,6 +109,18 @@
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
       "publishedAt": "2026-12-28T16:00:00Z",
       "date": "12月28日",
+      "translated": false
+    },
+    {
+      "id": "a696edd28276d6cb",
+      "category": "大模型",
+      "source": "Google DeepMind 官方",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "自动抓取了原文标题，建议打开来源阅读完整内容。",
+      "why": "了解模型能力的变化，并思考该如何用真实任务验证效果。",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "publishedAt": "2026-12-27T14:50:31Z",
+      "date": "12月27日",
       "translated": false
     },
     {
@@ -131,18 +143,6 @@
       "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
       "why": "关注新功能服务的真实场景、效果与使用限制。",
       "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "publishedAt": "2026-12-23T17:00:00Z",
-      "date": "12月23日",
-      "translated": false
-    },
-    {
-      "id": "77dd9fc472c29988",
-      "category": "Agent",
-      "source": "MIT Technology Review · 媒体",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
-      "why": "观察 Agent 如何调用工具、管理权限和保证任务可靠完成。",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
       "publishedAt": "2026-12-23T17:00:00Z",
       "date": "12月23日",
       "translated": false
