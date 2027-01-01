@@ -1,8 +1,44 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T07:06:55Z",
+  "generated_at": "2027-01-01T07:29:45Z",
   "source_mode": "rss_auto",
   "items": [
+    {
+      "id": "3e567ddae446f2b8",
+      "category": "产品",
+      "source": "TechCrunch · 媒体",
+      "title": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "why": "关注新功能服务的真实场景、效果与使用限制。",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "publishedAt": "2026-12-31T19:27:58Z",
+      "date": "12月31日",
+      "translated": false
+    },
+    {
+      "id": "6d27551caca93306",
+      "category": "产品",
+      "source": "TechCrunch · 媒体",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "why": "关注新功能服务的真实场景、效果与使用限制。",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "publishedAt": "2026-12-31T18:30:00Z",
+      "date": "12月31日",
+      "translated": false
+    },
+    {
+      "id": "f1ae40b8f953705d",
+      "category": "产品",
+      "source": "The Verge · 媒体",
+      "title": "2026’s biggest power play",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+      "why": "关注新功能服务的真实场景、效果与使用限制。",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "publishedAt": "2026-12-31T12:00:00Z",
+      "date": "12月31日",
+      "translated": false
+    },
     {
       "id": "abdceff32b3e1f27",
       "category": "大模型",
@@ -40,39 +76,15 @@
       "translated": false
     },
     {
-      "id": "0663f045dc6f9026",
-      "category": "产品",
-      "source": "The Verge · 媒体",
-      "title": "The year AI hacked it all",
-      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
-      "why": "关注新功能服务的真实场景、效果与使用限制。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "publishedAt": "2026-12-30T12:00:00Z",
+      "id": "bd9980bea6647d2d",
+      "category": "Agent",
+      "source": "Hugging Face 官方",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "自动抓取了原文标题，建议打开来源阅读完整内容。",
+      "why": "观察 Agent 如何调用工具、管理权限和保证任务可靠完成。",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "publishedAt": "2026-12-30T00:00:00Z",
       "date": "12月30日",
-      "translated": false
-    },
-    {
-      "id": "6786eb116754e9ca",
-      "category": "生产力",
-      "source": "TechCrunch · 媒体",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "why": "想想这项能力能否融入一个每周重复的任务，并衡量节省的时间。",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "publishedAt": "2026-12-30T00:02:26Z",
-      "date": "12月30日",
-      "translated": false
-    },
-    {
-      "id": "2db4cf3b9fa8c837",
-      "category": "产品",
-      "source": "TechCrunch · 媒体",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "why": "关注新功能服务的真实场景、效果与使用限制。",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "publishedAt": "2026-12-29T23:23:56Z",
-      "date": "12月29日",
       "translated": false
     },
     {
@@ -133,18 +145,6 @@
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "publishedAt": "2026-12-24T10:00:00Z",
       "date": "12月24日",
-      "translated": false
-    },
-    {
-      "id": "a04b944b7d212d5a",
-      "category": "产品",
-      "source": "MIT Technology Review · 媒体",
-      "title": "See the data behind our investigation of deaths at the border",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
-      "why": "关注新功能服务的真实场景、效果与使用限制。",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "publishedAt": "2026-12-23T17:00:00Z",
-      "date": "12月23日",
       "translated": false
     }
   ]
