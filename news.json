@@ -1,8 +1,56 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T07:29:45Z",
+  "generated_at": "2027-01-02T06:57:15Z",
   "source_mode": "rss_auto",
   "items": [
+    {
+      "id": "866a936d2cbc0478",
+      "category": "多模态",
+      "source": "The Verge · 媒体",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+      "why": "试试看图像、音频或视频能力是否能简化你已有的工作流。",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "publishedAt": "2027-01-01T21:08:31Z",
+      "date": "1月1日",
+      "translated": false
+    },
+    {
+      "id": "e6b9c48d9144cf04",
+      "category": "产品",
+      "source": "TechCrunch · 媒体",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "why": "关注新功能服务的真实场景、效果与使用限制。",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "publishedAt": "2027-01-01T18:00:00Z",
+      "date": "1月1日",
+      "translated": false
+    },
+    {
+      "id": "84992e71ae9fb144",
+      "category": "大模型",
+      "source": "The Verge · 媒体",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+      "why": "了解模型能力的变化，并思考该如何用真实任务验证效果。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "publishedAt": "2027-01-01T16:56:47Z",
+      "date": "1月1日",
+      "translated": false
+    },
+    {
+      "id": "739a2bee42024203",
+      "category": "大模型",
+      "source": "The Verge · 媒体",
+      "title": "Meet the new tech laws of 2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+      "why": "了解模型能力的变化，并思考该如何用真实任务验证效果。",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "publishedAt": "2027-01-01T13:00:00Z",
+      "date": "1月1日",
+      "translated": false
+    },
     {
       "id": "3e567ddae446f2b8",
       "category": "产品",
@@ -28,54 +76,6 @@
       "translated": false
     },
     {
-      "id": "f1ae40b8f953705d",
-      "category": "产品",
-      "source": "The Verge · 媒体",
-      "title": "2026’s biggest power play",
-      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
-      "why": "关注新功能服务的真实场景、效果与使用限制。",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "publishedAt": "2026-12-31T12:00:00Z",
-      "date": "12月31日",
-      "translated": false
-    },
-    {
-      "id": "abdceff32b3e1f27",
-      "category": "大模型",
-      "source": "TechCrunch · 媒体",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "why": "了解模型能力的变化，并思考该如何用真实任务验证效果。",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "publishedAt": "2026-12-30T15:27:00Z",
-      "date": "12月30日",
-      "translated": false
-    },
-    {
-      "id": "8fc32d8966601f43",
-      "category": "大模型",
-      "source": "The Verge · 媒体",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
-      "why": "了解模型能力的变化，并思考该如何用真实任务验证效果。",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "publishedAt": "2026-12-30T14:28:47Z",
-      "date": "12月30日",
-      "translated": false
-    },
-    {
-      "id": "d59403fd4f355a26",
-      "category": "大模型",
-      "source": "The Verge · 媒体",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
-      "why": "了解模型能力的变化，并思考该如何用真实任务验证效果。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "publishedAt": "2026-12-30T13:00:00Z",
-      "date": "12月30日",
-      "translated": false
-    },
-    {
       "id": "bd9980bea6647d2d",
       "category": "Agent",
       "source": "Hugging Face 官方",
@@ -83,8 +83,8 @@
       "summary": "自动抓取了原文标题，建议打开来源阅读完整内容。",
       "why": "观察 Agent 如何调用工具、管理权限和保证任务可靠完成。",
       "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "publishedAt": "2026-12-30T00:00:00Z",
-      "date": "12月30日",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "date": "12月31日",
       "translated": false
     },
     {
